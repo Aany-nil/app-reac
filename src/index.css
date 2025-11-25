@@ -1,0 +1,12 @@
+@import "tailwindcss";
+input{
+  @apply p-2 border-2 border-violet-700 mt-5 text-xl rounded-2xl;
+}
+
+button{
+  @apply py-4 bg-pink-700 mt-5 text-white rounded-2xl cursor-pointer;
+}
+
+p{
+  @apply bg-blue-700 p-2 rounded-2xl w-fit text-white mt-2;
+}
